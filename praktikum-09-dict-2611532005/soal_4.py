@@ -1,5 +1,5 @@
-list_absen = input().split()
-list_kumpul = input().split()
+list_absen = input("Class list: ").split()
+list_kumpul = input("Submissions: ").split()
 
 list_kumpul_set = set(list_kumpul)
 tidak_kumpul = set(list_absen) - (list_kumpul_set)
